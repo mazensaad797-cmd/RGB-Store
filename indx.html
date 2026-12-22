@@ -7,12 +7,29 @@
     }
 .header {
   background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+}
+.header-links a{
+  color:#ffffff;
 }
 
 </style>
 </head>
 <body>
 <div class="header">
-  <img src="images\logo.png"/>
-  <div/>
+  <img class="logo" src="images\logo.png"/>
+  <div class="header-links">
+    <a href="#">Home</a>
+    <a href="#">Our shop</a>
+    <a href="#">contact us</a>
+    <button>Sign in</button>
+    </div>
+  </div>
 </body>
