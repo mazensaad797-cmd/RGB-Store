@@ -53,3 +53,21 @@ border-radius: 15px;
   width: 410px;
   height: 385px;
 }
+.landing-page-search input {
+border-radius: 50px;
+border: none;
+outline: none;
+height: 30px;
+padding: 0 10px;
+}
+.landing-page-search button {
+background-color:#a400b4;
+color:#ffffff;
+border:none;
+border-radius: 20px;
+font-family: 'Chewy', cursive;
+padding: 5px 20px;
+}
+.landing-page-left-side {
+width: 400px;
+}
