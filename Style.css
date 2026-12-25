@@ -1,6 +1,7 @@
  body {
       margin: 0;
       font-family: 'Chewy', cursive;
+      background-color:#000000;
 }
 .header {
   background-color: #141414;
@@ -8,6 +9,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 10px 50px;
+  border-radius: 0px 0px 50px 50px;
 }
 .logo {
   width: 135px;
@@ -66,5 +68,19 @@ width: 400px;
 .trending-container {
   background-color:#141414;
   color:#ffffff;
-  padding: 50px;
+  padding: 10px 50px;
+  border-radius: 50px 50px 0 0 ;
+}
+.trending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.trending-header h1 {
+  margin-top: 0;
+}
+.trending-container span {
+  font-size: 20px;
+  color:#a400b4;
+  text-transform: uppercase;
 }
