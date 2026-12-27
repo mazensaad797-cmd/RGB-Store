@@ -69,3 +69,19 @@
   flex-direction: column;
   display: flex;
 }
+.bi {  background-color:#a400b4;
+  color:#ffffff;
+  border:none;
+  border-radius: 15px;
+  font-family: 'Chewy', cursive;
+  padding: 12px 36px;
+  width: 260px;
+  margin-top: 500px;
+  cursor: pointer;
+}
+  .bi:hover{
+      color:#ffffff;
+  padding: 10px 30px;
+  background-color:#9500b4;
+  border-radius: 15px;
+}
