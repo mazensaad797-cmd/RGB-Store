@@ -93,6 +93,7 @@ width: 400px;
   width: 200px;
   background-color:#000000;
   border-radius: 15px;
+  padding: 0 10px;
 }
 .card-info {
   padding: 0px 25px;
