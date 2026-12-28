@@ -1,28 +1,38 @@
-RGB Store is a multi-page gaming storefront built with HTML5 and CSS3 (using Flexbox, a dark theme with purple accents, and the Chewy Google Font). It features a landing page with navigation, a hero banner, a search bar, and a Trending Games catalog where each card links to a dedicated detail page displaying the poster (200x250px), developer/publisher, genre, modes, platforms, age rating, price, and a Buy (.bi) button, shopping card icon is the buttom that entering game buy page, home buttom is the buttom that get you back to home bage
+# RGB Store
+Comfort zone for gamers
 
-Included Games
-Red Dead Redemption 2 (rdr2.html)
+RGB Store is a static multi-page gaming storefront built with HTML and CSS. It showcases a catalog of games through a dark-themed landing page and individual game detail pages, helping visitors browse titles, check game info and prices, and navigate smoothly between pages.
 
-Assassin's Creed IV: Black Flag (acbf.html)
+Live demo: https://mazensaad797-cmd.github.io/RGB-Store/
 
-Ghost of Tsushima (got.html)
+## Games
+- Red Dead Redemption 2
+- Assassin's Creed IV: Black Flag
+- Ghost of Tsushima
+- Resident Evil 4
+- Resident Evil Requiem
+- The Last of Us Part II
+- Elden Ring
+- Dark Souls III
+- Sekiro: Shadows Die Twice
+- The Witcher 3: Wild Hunt
 
-Resident Evil 4 (re.html)
+## Features
+- A home page (`index.html`) with a top navigation bar, hero banner, search bar UI, and a Trending Games card grid.
+- Individual game detail pages displaying the cover poster (`200x250px`), developer/publisher, genre, modes, platforms, age rating, price, and a Buy button.
+- A shopping icon inside each game card on the landing page that opens that game's detail page.
+- A Home button in the top navigation bar that takes you back to the main page.
+- Dark theme with purple accents (`#a400b4`), Flexbox layouts, and the `Chewy` Google Font.
+- Local image assets with no JavaScript or frameworks.
 
-Resident Evil Requiem (rer.html)
+## Built With
+- HTML5
+- CSS3
+- Google Fonts (`Chewy`)
 
-The Last of Us Part II (lou.html)
+## Run Locally
+Download or clone the repository, keep the HTML files, CSS files, and `images` folder together, and open `index.html` in a browser.
 
-Elden Ring (el.html)
-
-Dark Souls III (ds.html)
-
-Sekiro: Shadows Die Twice (s.html)
-
-The Witcher 3: Wild Hunt (w.html)
-
-Live Demo
-https://mazensaad797-cmd.github.io/RGB-Store/
 ## Screenshots
 
 ### Landing Page & Trending Games
