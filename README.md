@@ -28,21 +28,21 @@ https://mazensaad797-cmd.github.io/RGB-Store/
 ### Landing Page & Trending Games
 | Hero Section | Trending Games (Row 1 & Preview) | Trending Games (Full Catalog) |
 | :---: | :---: | :---: |
-| ![RGB Store Hero](rgb-screenshots/home.png) | ![Trending Games Preview](rgb-screenshots/trending-1.png) | ![Trending Games Catalog](rgb-screenshots/trending-2.png) |
+| ![RGB Store Hero](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_50_24%20PM.png) | ![Trending Games Preview](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_50_36%20PM.png) | ![Trending Games Catalog](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_50_41%20PM.png) |
 
 ### Game Detail Pages
-| The Witcher 3 | Red Dead Redemption 2 | Assassin's Creed Black Flag |
+| Red Dead Redemption 2 | Assassin's Creed Black Flag | Ghost of Tsushima |
 | :---: | :---: | :---: |
-| ![The Witcher 3](rgb-screenshots/witcher3.png) | ![Red Dead Redemption 2](rgb-screenshots/rdr2.png) | ![Assassin's Creed Black Flag](rgb-screenshots/acbf.png) |
+| ![Red Dead Redemption 2](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_50_47%20PM.png) | ![Assassin's Creed Black Flag](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_50_55%20PM.png) | ![Ghost of Tsushima](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_51_01%20PM.png) |
 
-| Ghost of Tsushima | Resident Evil 4 | Resident Evil Requiem |
+| Resident Evil 4 | Resident Evil Requiem | The Last of Us Part II |
 | :---: | :---: | :---: |
-| ![Ghost of Tsushima](rgb-screenshots/got.png) | ![Resident Evil 4](rgb-screenshots/re4.png) | ![Resident Evil Requiem](rgb-screenshots/rer.png) |
+| ![Resident Evil 4](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_51_10%20PM.png) | ![Resident Evil Requiem](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_51_16%20PM.png) | ![The Last of Us Part II](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_51_48%20PM.png) |
 
-| The Last of Us Part II | Elden Ring | Dark Souls III |
+| Elden Ring | Dark Souls III | The Witcher 3 |
 | :---: | :---: | :---: |
-| ![The Last of Us Part II](rgb-screenshots/tlou2.png) | ![Elden Ring](rgb-screenshots/elden-ring.png) | ![Dark Souls III](rgb-screenshots/dark-souls-3.png) |
+| ![Elden Ring](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_51_54%20PM.png) | ![Dark Souls III](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_52_02%20PM.png) | ![The Witcher 3](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_52_23%20PM.png) |
 
 | Sekiro: Shadows Die Twice |
 | :---: |
-| ![Sekiro: Shadows Die Twice](rgb-screenshots/sekiro.png) |
+| ![Sekiro: Shadows Die Twice](rgb-screenshots/RGB%20Store%20and%207%20more%20pages%20-%20Personal%20-%20Microsoft%20Edge%2012_28_2026%206_52_17%20PM.png) |
