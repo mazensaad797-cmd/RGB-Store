@@ -23,3 +23,26 @@ The Witcher 3: Wild Hunt (w.html)
 
 Live Demo
 https://mazensaad797-cmd.github.io/RGB-Store/
+## Screenshots
+
+### Landing Page & Trending Games
+| Hero Section | Trending Games (Row 1 & Preview) | Trending Games (Full Catalog) |
+| :---: | :---: | :---: |
+| ![RGB Store Hero](rgb-screenshots/home.png) | ![Trending Games Preview](rgb-screenshots/trending-1.png) | ![Trending Games Catalog](rgb-screenshots/trending-2.png) |
+
+### Game Detail Pages
+| The Witcher 3 | Red Dead Redemption 2 | Assassin's Creed Black Flag |
+| :---: | :---: | :---: |
+| ![The Witcher 3](rgb-screenshots/witcher3.png) | ![Red Dead Redemption 2](rgb-screenshots/rdr2.png) | ![Assassin's Creed Black Flag](rgb-screenshots/acbf.png) |
+
+| Ghost of Tsushima | Resident Evil 4 | Resident Evil Requiem |
+| :---: | :---: | :---: |
+| ![Ghost of Tsushima](rgb-screenshots/got.png) | ![Resident Evil 4](rgb-screenshots/re4.png) | ![Resident Evil Requiem](rgb-screenshots/rer.png) |
+
+| The Last of Us Part II | Elden Ring | Dark Souls III |
+| :---: | :---: | :---: |
+| ![The Last of Us Part II](rgb-screenshots/tlou2.png) | ![Elden Ring](rgb-screenshots/elden-ring.png) | ![Dark Souls III](rgb-screenshots/dark-souls-3.png) |
+
+| Sekiro: Shadows Die Twice |
+| :---: |
+| ![Sekiro: Shadows Die Twice](rgb-screenshots/sekiro.png) |
